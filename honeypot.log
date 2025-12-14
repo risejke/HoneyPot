@@ -1,0 +1,12 @@
+{"timestamp": "2025-12-14T22:00:25.750079", "event_type": "CONNECTION", "data": {"ip": "10.0.2.15", "port": 37580}}
+{"timestamp": "2025-12-14T22:00:25.751354", "event_type": "ERROR", "data": {"ip": "10.0.2.15", "error": "[Errno 104] Connection reset by peer"}}
+{"timestamp": "2025-12-14T22:00:25.751465", "event_type": "DISCONNECTION", "data": {"ip": "10.0.2.15"}}
+{"timestamp": "2025-12-14T22:01:52.958179", "event_type": "CONNECTION", "data": {"ip": "10.0.2.15", "port": 39914}}
+{"timestamp": "2025-12-14T22:01:52.964607", "event_type": "ERROR", "data": {"ip": "10.0.2.15", "error": "[Errno 104] Connection reset by peer"}}
+{"timestamp": "2025-12-14T22:01:52.964693", "event_type": "DISCONNECTION", "data": {"ip": "10.0.2.15"}}
+{"timestamp": "2025-12-14T22:01:53.008455", "event_type": "CONNECTION", "data": {"ip": "10.0.2.15", "port": 39918}}
+{"timestamp": "2025-12-14T22:01:53.015938", "event_type": "DISCONNECTION", "data": {"ip": "10.0.2.15"}}
+{"timestamp": "2025-12-14T22:02:27.796004", "event_type": "CONNECTION", "data": {"ip": "10.0.2.15", "port": 54822}}
+{"timestamp": "2025-12-14T22:02:27.796663", "event_type": "CLIENT_BANNER", "data": {"ip": "10.0.2.15", "banner": "SSH-2.0-OpenSSH_8.4p1 Debian-5+deb11u1\r\n\u0000\u0000\u0005\n\u001481tWI+$-\u0000\u0000\u0000curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521,diffie-hellman-group-exchange-sha256,diffie-hellman-group16-sha512,diffie-hellman-group18-sha512,diffie-hellman-group14-sha256,ext-info-c\u0000\u0000\u0001ecdsa-sha2-nistp256-cert-v01@openssh.com,ecdsa-sha2-nistp384-cert-v01@openssh.com,ecdsa-sha2-nistp521-cert-v01@openssh.com,sk-ecdsa-sha2-nistp256-cert-v01@openssh.com,ssh-ed25519-cert-v01@openssh.com,sk-ssh-ed25519-cert-v01@openssh.com,rsa-sha2-512-cert-v01@openssh.com,rsa-sha2-256-cert-v01@openssh.com,ssh-rsa-cert-v01@openssh.com,ecdsa-sha2-nistp256,ecdsa-sha2-nistp384,ecdsa-sha2-nistp521,sk-ecdsa-sha2-nistp256@openssh.com,ssh-ed25519,sk-ssh-ed25519@openssh.com,rsa-sha2-512,rsa-sha2-256,ssh-rsa\u0000\u0000\u0000lchacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,aes256-gcm@openssh.com\u0000\u0000\u0000lchacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,aes256-gcm@"}}
+{"timestamp": "2025-12-14T22:02:27.796811", "event_type": "KEY_EXCHANGE", "data": {"ip": "10.0.2.15", "data_length": 528}}
+{"timestamp": "2025-12-14T22:02:53.100512", "event_type": "DISCONNECTION", "data": {"ip": "10.0.2.15"}}
